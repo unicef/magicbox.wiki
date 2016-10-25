@@ -12,7 +12,7 @@ Welcome to the magicbox wiki!
 
 ## Shapefile sources:
 - [GADM 2.8](http://biogeo.ucdavis.edu/data/gadm2.8/shp/)
-- Colombia: [github](http://github.com:santiblanko/colombia.geojson.git)
+- Colombia: [github](http://github.com/santiblanko/colombia.geojson)
   - ogr2ogr -f GeoJSON -t_srs crs:84 COL_2.geojson mpio.shp
   - Decided to replace GADM Colombia admins 1&2 with depto.shp(1) and mpio.shp(2)
     - ID_0: 53 (from GADM Colombia ID_0)
