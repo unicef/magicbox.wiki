@@ -1,12 +1,13 @@
 Welcome to the magicbox wiki!
 
 # Admins
+
 ## Azure:
   - Storage account: adminregions
   - Container: gadm-version (2-8)
 
 ## Unique ID:
-  = GADM 0 features: ID_0
+  - GADM 0 features: ID_0
   - GADM 1 features: ID_0, ID_1.
   - GADM 2, also has ID_0, ID_1, ID_2.
   - For unique id : country_ISO-ID_0-ID_1-ID_2-admin_name.downcased
@@ -21,6 +22,8 @@ Welcome to the magicbox wiki!
     - ID_2: properties.WCOLGEN02_
 
 ## [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
+    node app.js
+    node import_admins_elasticsearch.js
 
 ## [import_airports_to_docdb](https://github.com/unicef/import_airports_to_docdb)
   - Has 18+k airport geojson objects.
