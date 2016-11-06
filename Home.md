@@ -21,3 +21,6 @@ Welcome to the magicbox wiki!
     - ID_2: properties.WCOLGEN02_
 
 ## [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
+
+## [import_airports_to_docdb](https://github.com/unicef/import_airports_to_docdb)
+  - Has 18+k airport geojson objects.
