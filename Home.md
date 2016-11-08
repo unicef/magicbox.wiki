@@ -1,18 +1,25 @@
 Welcome to the magicbox wiki!
 
-# Admins
+## [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
+- Migrates data from Amadeus to azure blob storage
 
-## Azure:
+## [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
+- Downloads shapefiles for all countries from GADM.
+- Converts each shapefile to admins 0 through 2 and uploads to blob.
+
+### Admins
+
+### Azure:
   - Storage account: adminregions
   - Container: gadm-version (2-8)
 
-## Unique ID:
+### Unique ID:
   - GADM 0 features: ID_0
   - GADM 1 features: ID_0, ID_1.
   - GADM 2, also has ID_0, ID_1, ID_2.
   - For unique id : country_ISO-ID_0-ID_1-ID_2-admin_name.downcased
 
-## Shapefile sources:
+### Shapefile sources:
 - [GADM 2.8](http://biogeo.ucdavis.edu/data/gadm2.8/shp/)
 - Colombia: [github](http://github.com/santiblanko/colombia.geojson)
   - ogr2ogr -f GeoJSON -t_srs crs:84 COL_2.geojson mpio.shp
@@ -21,9 +28,7 @@ Welcome to the magicbox wiki!
     - ID_1: properties.DPTO
     - ID_2: properties.WCOLGEN02_
 
-## [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
-    node app.js
-    node import_admins_elasticsearch.js
+
 
 ## [import_airports_to_docdb](https://github.com/unicef/import_airports_to_docdb)
   - Has 18+k airport geojson objects.
