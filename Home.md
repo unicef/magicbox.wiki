@@ -6,7 +6,27 @@ Welcome to the magicbox wiki!
 ## [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
 - Downloads shapefiles for all countries from GADM.
 - Converts each shapefile to admins 0 through 2 and uploads to blob.
+    node app.js
 
+### ElasticSearch must be installed
+
+`
+curl -XPOST localhost:9200/admins -d '{
+  mappings: {
+    admin: {
+      properties: {
+        geometry: {
+          type: "geo_shape"
+        }
+      }
+    }
+  }
+}'
+`
+
+    node import_admins_elasticsearch.js -d santiblanko
+
+    nohup node  import_admins_elasticsearch.js -d gadm2-8> nohup1.out 2>&1&
 ### Admins
 
 ### Azure:
