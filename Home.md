@@ -10,8 +10,7 @@ Welcome to the magicbox wiki!
 
 ### ElasticSearch must be installed
 
-`
-curl -XPOST localhost:9200/admins -d '{
+`curl -XPOST localhost:9200/admins -d '{
   mappings: {
     admin: {
       properties: {
