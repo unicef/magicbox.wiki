@@ -53,3 +53,4 @@ Welcome to the magicbox wiki!
   - Has 18+k airport geojson objects.
 
 ## [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
+    node add_admins_to_airports.js
