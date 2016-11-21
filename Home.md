@@ -23,5 +23,5 @@ Welcome to the magicbox wiki!
 
 # Weather
 
-## (IBM Weather Fetcher)[https://github.com/unicef/ibm-weather-crawler]
+## [IBM Weather Fetcher](https://github.com/unicef/ibm-weather-crawler)
 - Fetches temperature, humidity, precipitation from start_date as set in config.
