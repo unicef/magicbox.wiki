@@ -10,4 +10,6 @@ Welcome to the magicbox wiki!
 - Imports admins to ElasticSearch (For aggegating mobility by airport to admin)
 
 ## [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
-    node add_admins_to_airports.js
+- Assigns admin regions to airports
+- by querying an api that takes lat/lon and returns an admin.
+- Airport is then indexed by elasticsearch
