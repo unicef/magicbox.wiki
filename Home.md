@@ -9,6 +9,12 @@ Welcome to the magicbox wiki!
     node app.js
 - Imports admins to ElasticSearch (For aggegating mobility by airport to admin)
 
+## [latlon_to_admin server](https://github.com/unicef/latlon-to-admin)
+- This is an api that takes latitude-longitude pairs, and returns an admin2 object
+- It is used by [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
+- API endpoint: /api/coords/
+- example: localhost:8080/api/coords/-9.302728,-47.285156,-18.907687, 29.154968
+
 ## [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
 - Assigns admin regions to airports
 - by querying an api that takes lat/lon and returns an admin.
