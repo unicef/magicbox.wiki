@@ -20,3 +20,5 @@ Welcome to the magicbox wiki!
 - Assigns admin regions to airports
 - by querying an api that takes lat/lon and returns an admin.
 - Airport is then indexed by elasticsearch
+
+# Weather
