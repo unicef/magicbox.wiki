@@ -9,9 +9,5 @@ Welcome to the magicbox wiki!
     node app.js
 - Imports admins to ElasticSearch (For aggegating mobility by airport to admin)
 
-
-## [import_airports_to_docdb](https://github.com/unicef/import_airports_to_docdb)
-  - Has 18+k airport geojson objects.
-
 ## [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
     node add_admins_to_airports.js
