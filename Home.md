@@ -5,9 +5,10 @@ Welcome to the magicbox wiki!
     ssh-keygen -t rsa
     sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update
     sudo apt-get install gdal-bin
+    
+    // https://github.com/creationix/nvm
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
     nvm install 6
-
 #Mobility
 
 ### [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
