@@ -41,6 +41,8 @@ Welcome to the magicbox wiki!
 - by querying an api that takes lat/lon and returns an admin.
 - Airport is then indexed by elasticsearch
 
+### [aggregate_airport_mobility_by_admin](https://github.com/unicef/aggregate_airport_mobility_by_admin)
+
 # Weather
 
 ### [IBM Weather Fetcher](https://github.com/unicef/ibm-weather-crawler)
