@@ -3,12 +3,16 @@ Welcome to the magicbox wiki!
 #vm
     sudo apt-get update
     ssh-keygen -t rsa
+
     sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update
     sudo apt-get install gdal-bin
-    
-    // https://github.com/creationix/nvm
+
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
     nvm install 6
+
+    sudo add-apt-repository -y ppa:webupd8team/java   
+    sudo apt-get update
+    sudo apt-get -y install oracle-java8-installer
 #Mobility
 
 ### [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
