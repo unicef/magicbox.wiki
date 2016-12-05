@@ -4,6 +4,7 @@ Welcome to the magicbox wiki!
     sudo apt-get update
     ssh-keygen -t rsa
 
+## Installing GDAL/OGR on Ubuntu
     sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update
     sudo apt-get install gdal-bin
 
