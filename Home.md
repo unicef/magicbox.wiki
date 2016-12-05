@@ -45,8 +45,8 @@ Welcome to the magicbox wiki!
 
 #Mobility
 
-### [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
-- Migrates data from Amadeus to azure blob storage
+### [amadeus_fetcher](http://github.com/unicef/amadeus_fetcher)
+- Migrates data from Amadeus sftp to azure blob storage.
 
 ### [aggregate_airport_mobility_by_admin](https://github.com/unicef/aggregate_airport_mobility_by_admin)
 
