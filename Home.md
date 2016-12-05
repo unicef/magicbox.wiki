@@ -25,16 +25,17 @@ Welcome to the magicbox wiki!
     cd elasticsearch-2.4.2/bin
     ./elasticsearch -d
 
-#Mobility
-
-### [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
-- Migrates data from Amadeus to azure blob storage
-
-### [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
+### One time ingestion
+#### [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
 - Downloads shapefiles for all countries from GADM.
 - Converts each shapefile to admins 0 through 2 and uploads to blob.
     node app.js
 - Imports admins to ElasticSearch (For aggegating mobility by airport to admin)
+
+### [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
+- Assigns admin regions to airports
+- by querying an api that takes lat/lon and returns an admin.
+- Airport is then indexed by elasticsearch
 
 ### [latlon_to_admin server](https://github.com/unicef/latlon-to-admin)
 - This is an api that takes latitude-longitude pairs, and returns an admin2 object
@@ -42,10 +43,10 @@ Welcome to the magicbox wiki!
 - API endpoint: /api/coords/
 - example: localhost:8080/api/coords/-9.302728,-47.285156,-18.907687, 29.154968
 
-### [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
-- Assigns admin regions to airports
-- by querying an api that takes lat/lon and returns an admin.
-- Airport is then indexed by elasticsearch
+#Mobility
+
+### [sftp2blob](http://github.com/unicef/sftp2blob) (Azure)
+- Migrates data from Amadeus to azure blob storage
 
 ### [aggregate_airport_mobility_by_admin](https://github.com/unicef/aggregate_airport_mobility_by_admin)
 
