@@ -10,16 +10,16 @@ Welcome to the magicbox wiki!
     sudo add-apt-repository ppa:ubuntugis/ppa && sudo apt-get update
     sudo apt-get install gdal-bin
 
-### Install nvm
+### nvm
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash
-### Install node
+### node
     nvm install 6
-### Install java
+### java
     sudo add-apt-repository -y ppa:webupd8team/java   
     sudo apt-get update
     sudo apt-get -y install oracle-java8-installer
 
-### Install ElasticSearch
+### ElasticSearch
     curl -L -O https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.4.1/elasticsearch-2.4.1.tar.gz
     tar -xvf elasticsearch-2.4.1.tar.gz
     cd elasticsearch-2.4.2/bin
