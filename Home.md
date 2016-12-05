@@ -20,7 +20,7 @@ Welcome to the magicbox wiki!
     sudo apt-get -y install oracle-java8-installer
 
 ### Install ElasticSearch
-    curl -L -O https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.4.2/elasticsearch-2.4.1.tar.gz
+    curl -L -O https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.4.1/elasticsearch-2.4.1.tar.gz
     tar -xvf elasticsearch-2.4.1.tar.gz
     cd elasticsearch-2.4.2/bin
     ./elasticsearch -d
