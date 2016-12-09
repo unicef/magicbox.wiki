@@ -22,7 +22,7 @@ Welcome to the magicbox wiki!
 ### ElasticSearch
     curl -L -O https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/tar/elasticsearch/2.4.1/elasticsearch-2.4.1.tar.gz
     tar -xvf elasticsearch-2.4.1.tar.gz
-    cd elasticsearch-2.4.2/bin
+    cd elasticsearch-2.4.1/bin
     ./elasticsearch -d
 
 ### One time ingestion
