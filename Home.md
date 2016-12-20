@@ -26,7 +26,7 @@ Welcome to the magicbox wiki!
     ./elasticsearch -d
 
 ### One time ingestion
-#### [download_admin_shapefiles_and_upload_geojson_to_blob](https://github.com/unicef/download_admin_shapefiles_and_upload_geojson_to_blob)
+#### [download_admin_shapefiles_and_import_geojson_to_elasticsearch](https://github.com/unicef/download_admin_shapefiles_and_import_geojson_to_elasticsearch)
 - Downloads shapefiles for all countries from GADM.
 - Converts each shapefile to admins 0 through 2 and uploads to blob.
     node app.js
