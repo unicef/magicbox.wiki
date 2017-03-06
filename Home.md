@@ -25,6 +25,13 @@ Welcome to the magicbox wiki!
     cd elasticsearch-2.4.1/bin
     ./elasticsearch -d
 
+### Postgres
+    sudo apt-get update
+    sudo apt-get install postgresql postgresql-contrib
+    sudo apt-get install postgis*
+    sudo -i -u postgres
+    CREATE USER user_name SUPERUSER;
+
 ### One time ingestion
 #### [download_admin_shapefiles_and_import_geojson_to_elasticsearch](https://github.com/unicef/download_admin_shapefiles_and_import_geojson_to_elasticsearch)
 - Downloads shapefiles for all countries from GADM.
