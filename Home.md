@@ -1,8 +1,8 @@
 Welcome to the magicbox wiki!
 
-#General Setup
+# General Setup
 
-##vm
+## vm
     sudo apt-get update
     ssh-keygen -t rsa
 
