@@ -29,9 +29,9 @@ Welcome to the magicbox wiki!
 ### [One time ingestion of administrative boundaries](https://github.com/unicef/shapefile-ingest)
 Download shapefiles from [gadm.org](www.gadm.org) and import to postgres.
 
-### Aggregate population rasters by administrative boundaries
+### [Aggregate population rasters by administrative boundaries](https://github.com/unicef/aggregate_rasters_by_admin)
 
-Downloads, imports, and aggregates country specific population rasters from [worldpop](www.worldpop.org.uk).
+Downloads, imports, and aggregates country specific population rasters from [worldpop](worldpop.org.uk).
 
 ##### Need to update all repos below this point.
 
