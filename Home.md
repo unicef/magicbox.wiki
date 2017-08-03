@@ -26,8 +26,8 @@ Welcome to the magicbox wiki!
     sudo -i -u postgres
     CREATE USER user_name SUPERUSER;
 
-### One time ingestion of administrative boundaries
-Download shapefiles from [gadm.org](www.gadm.org) and import to postgres [here](https://github.com/unicef/shapefile-ingest).
+### [One time ingestion of administrative boundaries](https://github.com/unicef/shapefile-ingest)
+Download shapefiles from [gadm.org](www.gadm.org) and import to postgres.
 
 ### Aggregate population rasters by administrative boundaries
 
