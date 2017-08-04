@@ -33,6 +33,10 @@ Download shapefiles from [gadm.org](www.gadm.org) and import to postgres.
 
 Downloads, imports, and aggregates country specific population rasters from [worldpop](worldpop.org.uk).
 
+### [Get zika cases from Paho](https://github.com/unicef/https://github.com/unicef/get_zika_cases_from_paho)
+
+### [Calculate risk for zika](https://github.com/unicef/calculate_risk_for_zika)
+
 ##### Need to update all repos below this point.
 
 ### [assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports)
@@ -41,7 +45,7 @@ Downloads, imports, and aggregates country specific population rasters from [wor
 - Airport is then indexed by elasticsearch
 
 
-#Mobility
+# Mobility
 
 ### [aggregate_airport_mobility_by_admin](https://github.com/unicef/aggregate_airport_mobility_by_admin)
 
