@@ -3,6 +3,9 @@
 Magic Box serves various kinds of data aggregated by administrative boundaries. In addition to Zika case data by country from Paho, the API also serves population, and mosquito prevalence by the highest admin level available at gadm.org.
 
 Each data value comes with an admin ID. An admin ID points to a specific shape in shapefile that represents an individual country. These shapefiles can all be found at gadm.org. 
+
+![Screenshot](https://github.com/unicef/magicbox/blob/master/public/images/admin_zeros.png)
+
 Here are three shape files for Afghanistan:
 
  
