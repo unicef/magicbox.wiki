@@ -6,7 +6,8 @@ Each data value comes with an admin ID. An admin ID points to a specific shape i
 
 ![Screenshot](https://github.com/unicef/magicbox/blob/master/public/images/admin_zeros.png)
 
-Here are three shape files for Afghanistan:
+For Afghanistan, the first country in the collection of 254, is at index 0. It has three admin levels:
+![Screenshot](https://github.com/unicef/magicbox/blob/master/public/images/admin_levels.png)
 
  
 
