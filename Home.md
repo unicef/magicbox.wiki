@@ -14,9 +14,6 @@ Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/)
 [import_shapefiles_to_postgres](https://www.github.com/unicef/download_shapefiles_from_gadm])
 
 
-### [One time ingestion of administrative boundaries](https://github.com/unicef/shapefile-ingest)
-Download shapefiles from [gadm.org](www.gadm.org) and import to postgres.
-
 ### [Aggregate population rasters by administrative boundaries](https://github.com/unicef/aggregate_rasters_by_admin)
 
 Downloads, imports, and aggregates country specific population rasters from [worldpop](worldpop.org.uk).
