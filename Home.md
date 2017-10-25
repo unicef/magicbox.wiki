@@ -1,17 +1,18 @@
 # Welcome to the Magic Box wiki!
 
-Magic Box serves various kinds of data aggregated by administrative boundaries. In addition to Zika case data by country from Paho, the API also serves population, and mosquito prevalence by the highest admin level available at gadm.org.
+Magic Box serves various kinds of data aggregated by administrative boundaries. Currently available:
 
-Each data value comes with an admin ID. An admin ID points to a specific shape in shapefile that represents an individual country. These shapefiles can all be found at gadm.org. 
+- Population
+- Mosquito prevalence (aegypti and albopictus)
+- Zika case data (weekly) for the Americas from Paho
 
-![Screenshot](https://github.com/unicef/magicbox/blob/master/public/images/admin_zeros.png)
+Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/). It comes with test data, but you can continue with the instructions below to get most of the same data we use.
 
-Afghanistan, the first country in the collection of 254, is at index 0. It has three admin levels:
-![Screenshot](https://github.com/unicef/magicbox/blob/master/public/images/admin_levels.png)
+[Download shapefiles from gadm.org](https://www.github.com/unicef/download_shapefiles_from_gadm])
 
- 
+[import_shapefiles_to_postgres](https://www.github.com/unicef/download_shapefiles_from_gadm])
 
-For example: bra_33_19_3630_gadm2–8 means the 3630'th admin 2, which belongs to the 19th admin 1, in the thirty third shapefile (one per country) of the gadm2.8 series. The iso code, ‘bra’, is just for spot checking.
+
 
 
 # General Setup
