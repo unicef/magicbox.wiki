@@ -7,7 +7,7 @@ Currently available:
 - Mosquito prevalence (aegypti and albopictus)
 - Zika case data (weekly) for the Americas from Paho
 
-![Screenshot](https://github.com/unicef/magicbox-open-api/blob/master/public/images/pop_mos_cas.png)
+![Screenshot](https://github.com/unicef/magicbox-open-api/blob/master/public/images/pop_mos_cas2.png)
 
 Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/). It comes with test data, but you can continue with the instructions below to get most of the same data we use.
 
