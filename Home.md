@@ -8,9 +8,9 @@ Currently available:
 
 Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/). It comes with test data, but you can continue with the instructions below to get most of the same data we use.
 
-1. [Download shapefiles from gadm.org](https://www.github.com/unicef/download_shapefiles_from_gadm)
+[Download shapefiles from gadm.org](https://www.github.com/unicef/download_shapefiles_from_gadm)
 
-2. [Import shapefiles to postgres](https://www.github.com/unicef/import_shapefiles_to_postgres)
+[Import shapefiles to postgres](https://www.github.com/unicef/import_shapefiles_to_postgres)
 
 [Latitude longitude coordinates to admin ID server](https://www.github.com/unicef/coordinates_to_admin_id_server)
 
