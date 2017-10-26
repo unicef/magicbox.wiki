@@ -13,16 +13,7 @@ Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/)
 
 [Import shapefiles to postgres](https://www.github.com/unicef/download_shapefiles_from_gadm)
 
+[Latitude longitude coordinates to admin ID server](https://www.github.com/unicef/coordinates_to_admin_id_server)
 
-### [Aggregate population rasters by administrative boundaries](https://github.com/unicef/aggregate_rasters_by_admin)
 
-Downloads, imports, and aggregates country specific population rasters from [worldpop](worldpop.org.uk).
-
-### [Get zika cases from Paho](https://github.com/unicef/https://github.com/unicef/get_zika_cases_from_paho)
-
-### [Calculate risk for zika](https://github.com/unicef/calculate_risk_for_zika)
-
-# Mobility
-
-### [aggregate_airport_mobility_by_admin](https://github.com/unicef/aggregate_airport_mobility_by_admin)
 
