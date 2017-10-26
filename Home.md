@@ -4,7 +4,7 @@ Magic Box serves various kinds of data aggregated by administrative boundaries.
 
 Currently available:
 
-![Screenshot](https://github.com/unicef/magicbox-open-api/blob/master/public/images/pop_mos_epi.png)
+![Screenshot](https://github.com/unicef/magicbox-open-api/blob/master/public/images/pop_mos_epi_2.png)
 
 Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/). It comes with test data, but you can continue with the instructions below to get most of the same data we use.
 
