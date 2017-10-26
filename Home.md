@@ -3,10 +3,19 @@
 Magic Box serves various kinds of data aggregated by administrative boundaries.
 
 Currently available:
+- Population
+- Mosquito prevalence
+- Epi case data
+
+With these data sources you can create things like:
 
 ![Screenshot](https://github.com/unicef/magicbox-open-api/blob/master/public/images/pop_mos_epi_2.png)
 
-Begin here by installing the [API](https://github.com/unicef/magicbox-open-api/). It comes with test data, but you can continue with the instructions below to get most of the same data we use.
+- You can fetch data from the API [here](http://magicbox-open-api.azurewebsites.net/docs)
+- Read an [article](https://medium.com/@mikefabrikant/the-magic-box-wiki-a69e20a1dcfe) about it.
+- Install the [API](https://github.com/unicef/magicbox-open-api/) locally. (It comes with test data, but you can continue with the instructions below to get most of the same data we use.)
+
+### Get the tools we use to download and aggregate the data
 
 [Download shapefiles from gadm.org](https://www.github.com/unicef/download_shapefiles_from_gadm)
 
