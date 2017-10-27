@@ -23,7 +23,7 @@ With these data sources you can create things like:
 - [Latitude longitude coordinates to admin ID server](https://www.github.com/unicef/coordinates_to_admin_id_server)
 - Aggregate worldpop.org.uk population by admin
 - Aggregate mosquito prevalence admin
-- Download Zika case data from Paho and aggregate by ISO week
+- [Download Zika case data from Paho and aggregate by ISO week](github.com/unicef/get_zika_cases_from_paho)
 
 
 
