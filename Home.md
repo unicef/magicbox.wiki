@@ -1,7 +1,5 @@
 # Welcome to the Magic Box wiki!
 
-UNICEF's Office of Innovation is developing software intended to use real-time data to inform life-saving humanitarian responses to emergency situations. This open-source platform ingests data from both public sources and from private sector partners, and generates insights based on methodologies and algorithms provided by our data science team. Magic Box was first trialed during the 2014 Ebola crisis in West Africa. A second version was developed with Google in response to the Zika outbreak in 2015. Applications of this platform include epidemics, response to natural disasters, estimation of indicators such as youth unemployment, literacy index, and others.
-
 Magic Box serves various kinds of data aggregated by administrative boundaries.
 
 Currently available:
