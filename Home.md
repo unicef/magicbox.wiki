@@ -1,6 +1,6 @@
 # Welcome to the Magic Box wiki!
 
-Magic Box serves various kinds of data aggregated by administrative boundaries.
+Magic Box serves various kinds of data, aggregated by administrative boundaries, that the data science team finds useful.
 
 Currently available:
 - Population
