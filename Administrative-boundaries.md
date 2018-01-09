@@ -7,7 +7,7 @@ UNICEF uses **administrative boundaries** (or administrative areas) to define ge
 * Municipality
 * And more…
 
-ABs come from [GADM](http://gadm.org/ "Global Administrative Areas - Boundaries without limits") and the [Humanitarian Data Exchange](https://data.humdata.org/ "The Humanitarian Data Exchange - Find, share and use humanitarian data all in one place") (HumData), databases of global administrative areas. These databases make it easier to work with this data in GIS or related software.
+ABs come from [GADM](http://gadm.org/ "Global Administrative Areas - Boundaries without limits") and the [Humanitarian Data Exchange](https://data.humdata.org/ "The Humanitarian Data Exchange - Find, share and use humanitarian data all in one place") (HumData), databases of global administrative areas. In addition, more ABs may come from other sources like municipal governments. These databases make it easier to work with this data in GIS or related software.
 
 
 ## Levels
