@@ -18,8 +18,8 @@ UNICEF uses this system of levels:
 
 * **Level 0**: Countries
 * **Level 1**: States
-* **Level 2**: ?
-* **Level 3**: ?
+* **Level 2**: Counties
+* **Level 3**: Municipalities
 * And so on…
 
 
