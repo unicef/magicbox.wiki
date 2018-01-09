@@ -7,7 +7,7 @@ UNICEF uses **administrative boundaries** (or administrative areas) to define ge
 * Municipality
 * And more…
 
-ABs come from [GADM](http://gadm.org/), a database of global administrative areas. GADM makes it easier to work with this data in GIS or related software. GADM contains approximately 294,430 administrative areas. GADM's data is free for academic and non-commercial use.
+ABs come from [GADM](http://gadm.org/ "Global Administrative Areas - Boundaries without limits") and the [Humanitarian Data Exchange](https://data.humdata.org/ "The Humanitarian Data Exchange - Find, share and use humanitarian data all in one place") (HumData), databases of global administrative areas. These databases make it easier to work with this data in GIS or related software.
 
 
 ## Levels
@@ -25,9 +25,11 @@ UNICEF uses this system of levels:
 
 ## Why we use ABs
 
-Different definitions of geographic areas by different nations makes worldwide geographic mapping a challenge. Not everyone uses the same names for regions. In MagicBox projects, we create an `admin_id` from ABs.
+Different definitions of geographic areas by different nations makes worldwide geographic mapping a challenge. Not everyone uses the same names for regions. In MagicBox projects, each region, or **shape**, is assigned an `admin_id`.
 
-An `admin_id` points to a specific shape in a shapefile that represents an individual country. Each shape is assigned an ID. See the following example of an AB for Afghanistan, with an `admin_id`.
+An `admin_id` is an interpretation of a political border for a specific time. They point to a specific shape in a shapefile that represents an individual country. Time is a part of the admin ID to ingest historical data. For example, mobility or temperature might require a series from an earlier date where a region was known by a different name.
+
+See the following example of an AB for Afghanistan, with an `admin_id`.
 
 ![Example of an administrative boundary for Afghanistan](https://cdn-images-1.medium.com/max/800/1*wAatd2Qiu5vXYmatpVCcmg.png)
 
