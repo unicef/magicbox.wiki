@@ -3,7 +3,7 @@ All MagicBox projects and repositories underneath the UNICEF GitHub organization
 | Repository | Description | Maintainers |
 |------------|-------------|-------------|
 | [unicef/aggregate_airport_mobility](https://github.com/unicef/aggregate_airport_mobility) | Aggregate Amadeus mobility data by administrative boundary to produce CSV output | [@mikefab](https://github.com/mikefab), [@carloscdias](https://github.com/carloscdias) |
-| [unicef/assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports) | | [@mikefab](https://github.com/mikefab) |
+| [unicef/assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports) | Given airports with incorrect administrative boundaries, query and check against Google API for location data and create CSV output for corrected administrative boundaries | [@mikefab](https://github.com/mikefab) |
 | [unicef/coordinates_to_admin_id_server](https://github.com/unicef/coordinates_to_admin_id_server) | API that takes latitude/longitude pairs, and returns an ID and metadata for the administrative boundaries they're located within | [@mikefab](https://github.com/mikefab) |
 | [unicef/magicbox](https://github.com/unicef/magicbox) | Documentation and other general resources related to MagicBox | [@mikefab](https://github.com/mikefab) |
 | [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api) | API to serve open data aggregated by administrative boundaries | [@mikefab](https://github.com/mikefab) |
