@@ -1,9 +1,15 @@
 Thank you for your interest in contributing to a UNICEF project! UNICEF believes in new approaches, partnerships, and technologies that support realizing children's rights are critical to improving their lives. People like you can help contribute to our mission, and we'd love your help!
 
-* **[What is this?]()**
-* **[Contribute what?]()**
-* **[Ground rules]()**
-* **[Getting started]()**
+
+## Table of contents
+
+* **[What is this?](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#what-is-this)**
+* **[Contribute what?](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#contribute-what)**
+* **[Ground rules](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#ground-rules)**
+* **[Getting started](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#getting-started)**
+* **[Report a bug](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#report-a-bug)**
+* **[Code review process](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#code-review-process)**
+* **[Community](https://github.com/unicef/magicbox/wiki/Contributing-guidelines#community)**
 
 
 ## What is this?
@@ -23,10 +29,9 @@ There are different ways to contribute to a project. Some ways to contribute are
 
 ## Ground rules
 
-These ground rules are the basic responsibilities for contributing to the
-project.
+These ground rules are the basic responsibilities for contributing to the project.
 
-* DO's
+* **DO's**
     * DO run unit tests before submitting a pull request
     * DO create issues first for major changes / enhancements you want to make
         * Discuss things transparently first and get community feedback
@@ -34,7 +39,7 @@ project.
         * If you want to submit multiple things, submit multiple pull requests
     * DO write unit tests for new features
     * DO write [good commit messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
-* DON'Ts
+* **DON'Ts**
     * DON'T commit changes to files irrelevant to your pull request (e.g. `gitignore`)
 
 
@@ -61,12 +66,9 @@ When filing an issue, answer these five questions:
 
 ## Code review process
 
-The core team at the UNICEF Office of Innovation reviews pull requests on a
-weekly basis. The core team may vary – see an updated list [on the MagicBox
-wiki](https://github.com/unicef/magicbox/wiki/Project-index).
+The core team at the UNICEF Office of Innovation reviews pull requests on a weekly basis. The core team may vary – see an updated list [on the MagicBox wiki](https://github.com/unicef/magicbox/wiki/Project-index).
 
-Expect a response on new pull requests **within five business days** (Mon-Fri).
-If you don't receive any feedback, please follow up with a new comment!
+Expect a response on new pull requests **within five business days** (Mon-Fri). If you don't receive any feedback, please follow up with a new comment!
 
 
 ## Community
