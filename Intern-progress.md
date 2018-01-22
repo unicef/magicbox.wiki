@@ -22,3 +22,4 @@ Quick matrix to explain what is enabled / working for MagicBox repos, between Tr
 | [unicef/coordinates_to_admin_id_server](https://github.com/unicef/coordinates_to_admin_id_server) | **YES** | **YES** |
 | [unicef/magicbox](https://github.com/unicef/magicbox) | **YES** | **YES** |
 | [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api) | _Needs to be enabled_ | - |
+| [unicef/maps](https://github.com/unicef/maps) | - | - |
