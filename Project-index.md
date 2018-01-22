@@ -9,3 +9,4 @@ All MagicBox projects and repositories underneath the UNICEF GitHub organization
 | [unicef/coordinates_to_admin_id_server](https://github.com/unicef/coordinates_to_admin_id_server) | API that takes latitude/longitude pairs, and returns an ID and metadata for the administrative boundaries they're located within | [@mikefab](https://github.com/mikefab) |
 | [unicef/magicbox](https://github.com/unicef/magicbox) | Documentation and other general resources related to MagicBox | [@mikefab](https://github.com/mikefab) |
 | [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api) | API to serve open data aggregated by administrative boundaries | [@mikefab](https://github.com/mikefab) |
+| [unicef/maps](https://github.com/unicef/maps) | | [@mikefab](https://github.com/mikefab), [@ayanez17](https://github.com/ayanez17) |
