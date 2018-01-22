@@ -15,10 +15,10 @@ Quick matrix to explain what is enabled / working for MagicBox repos, between Tr
 
 | Repo | TravisCI? | ReadTheDocs? |
 |------|:---------:|:------------:|
-| [unicef/aggregate_rasters_by_admin](https://github.com/unicef/aggregate_rasters_by_admin) | - | - |
-| [unicef/aggregate_raster_by_shapefile](https://github.com/unicef/aggregate_raster_by_shapefile) | - | - |
+| [unicef/aggregate_rasters_by_admin](https://github.com/unicef/aggregate_rasters_by_admin) | _No unit tests_ | - |
+| [unicef/aggregate_raster_by_shapefile](https://github.com/unicef/aggregate_raster_by_shapefile) | _No unit tests_ | - |
 | [unicef/aggregate_airport_mobility](https://github.com/unicef/aggregate_airport_mobility) | **YES** | - |
-| [unicef/assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports) | - | - |
+| [unicef/assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports) | _No unit tests_ | - |
 | [unicef/coordinates_to_admin_id_server](https://github.com/unicef/coordinates_to_admin_id_server) | **YES** | **YES** |
 | [unicef/magicbox](https://github.com/unicef/magicbox) | **YES** | **YES** |
 | [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api) | _Needs to be enabled_ | - |
