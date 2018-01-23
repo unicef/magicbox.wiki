@@ -10,3 +10,16 @@ All MagicBox projects and repositories underneath the UNICEF GitHub organization
 | [unicef/magicbox](https://github.com/unicef/magicbox) | Documentation and other general resources related to MagicBox | [@mikefab](https://github.com/mikefab) |
 | [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api) | API to serve open data aggregated by administrative boundaries | [@mikefab](https://github.com/mikefab) |
 | [unicef/maps](https://github.com/unicef/maps) | | [@mikefab](https://github.com/mikefab), [@ayanez17](https://github.com/ayanez17) |
+
+## Proposed renames
+
+We want to better unify the above repos under MagicBox. Per Evan's feedback, this is a list of proposed renames.
+
+* [unicef/aggregate_rasters_by_admin](https://github.com/unicef/aggregate_rasters_by_admin/settings): **magicbox-aggregate-raster-admin**
+* [unicef/aggregate_raster_by_shapefile](https://github.com/unicef/aggregate_raster_by_shapefile/settings): **magicbox-aggregate-raster-shapefile**
+* [unicef/aggregate_airport_mobility](https://github.com/unicef/aggregate_airport_mobility/settings): **magicbox-aggregate-mobility**
+* [unicef/assign_admins_to_airports](https://github.com/unicef/assign_admins_to_airports/settings): **magicbox-admins-to-airports**
+* [unicef/coordinates_to_admin_id_server](https://github.com/unicef/coordinates_to_admin_id_server/settings): **magicbox-latlong-server**
+* [unicef/magicbox](https://github.com/unicef/magicbox): _no change_
+* [unicef/magicbox-open-api](https://github.com/unicef/magicbox-open-api): _no change_
+* [unicef/maps](https://github.com/unicef/maps/settings): **magicbox-maps**
